@@ -1,0 +1,23 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large generated outputs & local raw data (optional to ignore; keep tracked docs)
+data/raw/*.csv
+data/raw/*.las
+data/processed/*.csv
+data/processed/*.parquet
+outputs/models/*.json
+outputs/models/*.joblib
+outputs/figures/*.png
